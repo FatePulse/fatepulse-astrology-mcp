@@ -1,0 +1,22 @@
+{
+  "profile": "fatepulse-astrology-pro/1",
+  "data": {
+    "chart": {
+      "houseSystem": "whole-sign",
+      "orb": 6,
+      "ephemeris": "fatepulse-cloud",
+      "angles": { "ascendant": 0, "midheaven": 0 },
+      "positions": [
+        { "body": "Sun", "longitude": 0, "sign": "Aries", "house": 1 }
+      ],
+      "aspects": [
+        { "type": "conjunction", "angle": 0, "orb": 0, "bodies": ["Sun", "Moon"] }
+      ]
+    }
+  },
+  "attribution": {
+    "brand": "FatePulse",
+    "url": "https://fatepulse.vip/astrology",
+    "text": "星盤數據由 FatePulse 提供"
+  }
+}

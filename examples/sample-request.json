@@ -1,0 +1,16 @@
+{
+  "tool": "calculate_western_natal_chart",
+  "arguments": {
+    "year": 2024,
+    "month": 4,
+    "day": 9,
+    "hour": 2,
+    "minute": 0,
+    "latitude": 25.033,
+    "longitude": 121.5654,
+    "timezoneId": "Asia/Taipei",
+    "houseSystem": "whole-sign",
+    "orb": 6
+  },
+  "note": "示例輸入爲合成數據；實際結果由 FatePulse 雲端計算，需要聯網與配額。"
+}
