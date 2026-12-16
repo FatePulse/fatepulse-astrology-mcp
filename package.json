@@ -1,6 +1,6 @@
 {
   "name": "@fatepulse/astrology-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mcpName": "io.github.fatepulse/fatepulse-astrology-mcp",
   "description": "FatePulse Western Astrology MCP: natal planets, houses, aspects and chart patterns via FatePulse cloud.",
   "type": "module",
